@@ -1,0 +1,66 @@
+{
+ "room": "104",
+ "yaw_deg": 0.0,
+ "items": [
+  {
+   "name": "pano_1_entry",
+   "test": false,
+   "source": "pano_1_entry.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    4.13,
+    -0.13,
+    0.96
+   ],
+   "start_towards": "window",
+   "mb": 0.44,
+   "mb_s": 0.14
+  },
+  {
+   "name": "pano_2_room_centre",
+   "test": false,
+   "source": "pano_2_room_centre.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    1.8088,
+    -0.1302,
+    0.7464
+   ],
+   "start_towards": "window",
+   "mb": 0.56,
+   "mb_s": 0.18
+  },
+  {
+   "name": "pano_3_window_corner",
+   "test": false,
+   "source": "pano_3_window_corner.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    -0.9888,
+    -0.9302,
+    1.8448
+   ],
+   "start_towards": "bed",
+   "mb": 0.65,
+   "mb_s": 0.22
+  },
+  {
+   "name": "pano_4_mirror_side",
+   "test": false,
+   "source": "pano_4_mirror_side.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    2.53,
+    -0.13,
+    0.2
+   ],
+   "start_towards": "window",
+   "mb": 0.6,
+   "mb_s": 0.19
+  }
+ ]
+}

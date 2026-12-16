@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230f6f73'/%3E%3C/svg%3E">
+<meta name="robots" content="noindex">
+<title>Room 104</title>
+<style>
+  :root { --ink:#24211d; --muted:#6c655c; --panel:rgba(255,253,249,.88); --line:rgba(60,50,40,.16); --accent:#0f6f73; }
+  * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
+  html, body { margin:0; height:100%; overflow:hidden; background:#1c1a17; color:var(--ink);
+    font:14px/1.35 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; overscroll-behavior:none; }
+  canvas { display:block; touch-action:none; outline:none; }
+  button { font:inherit; color:var(--ink); background:rgba(255,255,255,.9); border:1px solid var(--line); border-radius:999px;
+    padding:6px 13px; cursor:pointer; white-space:nowrap; }
+  button:hover { border-color:var(--accent); }
+  button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  .bar { position:fixed; display:flex; gap:6px; align-items:center; z-index:3; }
+  #top { top:calc(10px + env(safe-area-inset-top)); left:calc(10px + env(safe-area-inset-left)); right:10px; flex-wrap:wrap; pointer-events:none; }
+  #top > * { pointer-events:auto; }
+  #title { background:var(--panel); border-radius:999px; padding:6px 13px; font-weight:600; border:1px solid var(--line); }
+  #seg { display:flex; background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:2px; }
+  #seg button { border:0; background:transparent; padding:5px 12px; }
+  #seg button.on { background:var(--accent); color:#fff; }
+  #top .gap { flex:1; }
+  #chips { bottom:calc(10px + env(safe-area-inset-bottom)); left:10px; right:10px; overflow-x:auto; scrollbar-width:none; padding:2px; }
+  #chips::-webkit-scrollbar { display:none; }
+  #chips button { background:var(--panel); }
+  #chips button.on { background:var(--accent); border-color:var(--accent); color:#fff; }
+  body.touch #hint { bottom:calc(64px + env(safe-area-inset-bottom)); }
+  body.touch.walk #hint { bottom:calc(200px + env(safe-area-inset-bottom)); }
+  #hint { position:fixed; left:50%; transform:translateX(-50%); bottom:calc(58px + env(safe-area-inset-bottom)); z-index:2;
+    background:rgba(30,26,22,.72); color:#fff; padding:6px 13px; border-radius:999px; font-size:13px; pointer-events:none;
+    transition:opacity .6s; white-space:nowrap; opacity:0; }
+  #stick { display:none; position:fixed; left:calc(18px + env(safe-area-inset-left)); bottom:calc(66px + env(safe-area-inset-bottom));
+    width:124px; height:124px; border-radius:50%; background:rgba(255,255,255,.18); border:2px solid rgba(255,255,255,.55);
+    z-index:3; touch-action:none; -webkit-user-select:none; user-select:none; }
+  #knob { position:absolute; left:37px; top:37px; width:50px; height:50px; border-radius:50%; background:rgba(255,255,255,.85);
+    box-shadow:0 1px 4px rgba(0,0,0,.3); pointer-events:none; }
+  body.touch.walk #stick { display:block; }
+  #hot { position:fixed; inset:0; pointer-events:none; z-index:2; }
+  .spot { position:absolute; width:46px; height:46px; margin:-23px 0 0 -23px; border-radius:50%; pointer-events:auto; cursor:pointer;
+    background:rgba(255,255,255,.28); border:3px solid #fff; box-shadow:0 0 0 1px rgba(0,0,0,.25), 0 2px 8px rgba(0,0,0,.35); padding:0; }
+  .spot span { position:absolute; left:50%; top:52px; transform:translateX(-50%); background:rgba(30,26,22,.75); color:#fff;
+    padding:3px 9px; border-radius:999px; font-size:12px; white-space:nowrap; }
+  #load { position:fixed; inset:0; z-index:9; display:flex; flex-direction:column; gap:12px; align-items:center; justify-content:center;
+    background:#f4efe7; color:var(--muted); transition:opacity .45s; }
+  #load.gone { opacity:0; pointer-events:none; }
+  #load h1 { margin:0; font-size:22px; font-weight:600; color:var(--ink); letter-spacing:.01em; }
+  #loadpct { font-variant-numeric:tabular-nums; font-size:12px; }
+  #load .track { width:220px; height:4px; background:#e2d9cc; border-radius:2px; overflow:hidden; }
+  #load .fill { height:100%; width:0; background:var(--accent); transition:width .2s; }
+  #fade { position:fixed; inset:0; background:#000; opacity:0; pointer-events:none; transition:opacity .22s; z-index:2; }
+  #stats { position:fixed; right:10px; top:calc(56px + env(safe-area-inset-top)); z-index:3; background:rgba(0,0,0,.6); color:#fff;
+    font:12px/1.4 ui-monospace, Consolas, monospace; padding:6px 9px; border-radius:8px; display:none; white-space:pre; }
+  body.shot #top, body.shot #chips, body.shot #hint, body.shot #stick, body.shot #stats, body.shot #hot { display:none !important; }
+  #fs { padding:6px 9px; line-height:0; }
+  #help { padding:6px 11px; font-weight:600; }
+  #hint.long { white-space:normal; max-width:min(560px, 92vw); text-align:center; }
+  #fs svg { width:16px; height:16px; }
+  @media (max-width:640px) {
+    button { padding:8px 12px; font-size:14px; }
+    #title { padding:7px 11px; }
+    #seg button { padding:6px 10px; }
+    #hint { font-size:12px; white-space:normal; text-align:center; width:max-content; max-width:calc(100vw - 40px); }
+  }
+  @media (max-height:460px) and (orientation:landscape) {
+    #stick { bottom:calc(58px + env(safe-area-inset-bottom)); width:108px; height:108px; }
+    #knob { left:29px; top:29px; }
+    body.touch.walk #hint { bottom:calc(64px + env(safe-area-inset-bottom)); left:auto; right:12px; transform:none; }
+  }
+</style>
+<script type="importmap">{ "imports": { "three": "./lib/three.module.js" } }</script>
+</head>
+<body>
+<div id="load"><h1>Room 104</h1><div id="loadmsg">Loading the room</div><div class="track"><div class="fill" id="loadfill"></div></div><div id="loadpct">0 %</div></div>
+<div id="top" class="bar">
+  <div id="title">Room 104</div>
+  <div id="seg"><button id="mWalk" class="on">Walk</button><button id="mPano">360 views</button></div>
+  <div class="gap"></div>
+  <button id="tilt" style="display:none">Tilt</button>
+  <button id="quality" title="Switch between the sharper and the lighter version">Lighter</button>
+  <button id="help" title="How to move around" aria-label="Help">?</button>
+  <button id="fs" title="Full screen" aria-label="Full screen"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><path d="M1.5 5.5v-4h4M10.5 1.5h4v4M14.5 10.5v4h-4M5.5 14.5h-4v-4"/></svg></button>
+</div>
+<div id="chips" class="bar"></div>
+<div id="hint"></div>
+<div id="stick"><div id="knob"></div></div>
+<div id="hot"></div>
+<div id="fade"></div>
+<div id="stats"></div>
+<script type="module" src="./js/app.js"></script>
+</body>
+</html>
