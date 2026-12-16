@@ -7,7 +7,12 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230f6f73'/%3E%3C/svg%3E">
 <meta name="robots" content="noindex">
-<title>Room 104</title>
+<title>Mathura Residency | Deluxe Room 104</title>
+<meta name="description" content="Actual design of our room, modelled in 3D.">
+<meta property="og:site_name" content="Mathura Residency">
+<meta property="og:title" content="Mathura Residency | Deluxe Room 104">
+<meta property="og:description" content="Actual design of our room, modelled in 3D. Walk through it in your browser.">
+<meta property="og:type" content="website">
 <style>
   :root { --ink:#24211d; --muted:#6c655c; --panel:rgba(255,253,249,.88); --line:rgba(60,50,40,.16); --accent:#0f6f73; }
   * { box-sizing:border-box; -webkit-tap-highlight-color:transparent; }
@@ -22,6 +27,7 @@
   #top { top:calc(10px + env(safe-area-inset-top)); left:calc(10px + env(safe-area-inset-left)); right:10px; flex-wrap:wrap; pointer-events:none; }
   #top > * { pointer-events:auto; }
   #title { background:var(--panel); border-radius:999px; padding:6px 13px; font-weight:600; border:1px solid var(--line); }
+  #title span { font-weight:400; color:var(--muted); margin-left:7px; }
   #seg { display:flex; background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:2px; }
   #seg button { border:0; background:transparent; padding:5px 12px; }
   #seg button.on { background:var(--accent); color:#fff; }
@@ -50,6 +56,8 @@
     background:#f4efe7; color:var(--muted); transition:opacity .45s; }
   #load.gone { opacity:0; pointer-events:none; }
   #load h1 { margin:0; font-size:22px; font-weight:600; color:var(--ink); letter-spacing:.01em; }
+  #load h2 { margin:-8px 0 0; font-size:16px; font-weight:500; color:var(--accent); }
+  #load p { margin:0 20px 10px; text-align:center; }
   #loadpct { font-variant-numeric:tabular-nums; font-size:12px; }
   #load .track { width:220px; height:4px; background:#e2d9cc; border-radius:2px; overflow:hidden; }
   #load .fill { height:100%; width:0; background:var(--accent); transition:width .2s; }
@@ -76,9 +84,9 @@
 <script type="importmap">{ "imports": { "three": "./lib/three.module.js" } }</script>
 </head>
 <body>
-<div id="load"><h1>Room 104</h1><div id="loadmsg">Loading the room</div><div class="track"><div class="fill" id="loadfill"></div></div><div id="loadpct">0 %</div></div>
+<div id="load"><h1>Mathura Residency</h1><h2>Deluxe Room 104</h2><p>Actual design of our room, modelled in 3D</p><div id="loadmsg">Loading the room</div><div class="track"><div class="fill" id="loadfill"></div></div><div id="loadpct">0 %</div></div>
 <div id="top" class="bar">
-  <div id="title">Room 104</div>
+  <div id="title">Mathura Residency<span>Deluxe Room 104</span></div>
   <div id="seg"><button id="mWalk" class="on">Walk</button><button id="mPano">360 views</button></div>
   <div class="gap"></div>
   <button id="tilt" style="display:none">Tilt</button>
@@ -92,6 +100,6 @@
 <div id="hot"></div>
 <div id="fade"></div>
 <div id="stats"></div>
-<script type="module" src="./js/app.js"></script>
+<script type="module" src="./js/app.js?v=2"></script>
 </body>
 </html>
