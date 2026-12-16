@@ -7,6 +7,12 @@ import { Planar } from './reflect.js';
 import { Walker } from './walk.js';
 import { PanoViewer } from './pano.js';
 
+// the web host sometimes answers 'busy' for a single file: try each file up to 4 times before giving up
+const again = async f => { for (let i = 0; ; i++) { try { return await f(); } catch (e) { if (i >= 3) throw e; await new Promise(r => setTimeout(r, 500 * 2 ** i)); } } };
+const load0 = THREE.Loader.prototype.loadAsync;
+THREE.Loader.prototype.loadAsync = function (url, onProgress) { return again(() => load0.call(this, url, onProgress)); };
+const fetch = (url, opt) => again(async () => { const r = await window.fetch(url, opt); if (r.status >= 500 || r.status === 429) throw new Error(url + ' ' + r.status); return r; });
+
 const Q = new URLSearchParams(location.search);
 const ROOM = window.ROOM_NOW;                  // set in index.html from ?room=
 const BASE = `data/${ROOM}/`;
@@ -41,7 +47,7 @@ U.uReflHDR.value = HDR_RT ? 1 : 0;
 const worker = new Worker(new URL('./pngworker.js', import.meta.url));
 let wid = 0; const waiting = new Map();
 worker.onmessage = e => { const w = waiting.get(e.data.id); waiting.delete(e.data.id); e.data.error ? w.rej(new Error(e.data.error)) : w.res(e.data); };
-const decodePNG = url => new Promise((res, rej) => { const id = ++wid; waiting.set(id, { res, rej }); worker.postMessage({ id, url: new URL(url, location.href).href }); });
+const decodePNG = url => again(() => new Promise((res, rej) => { const id = ++wid; waiting.set(id, { res, rej }); worker.postMessage({ id, url: new URL(url, location.href).href }); }));
 
 const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x000000);
