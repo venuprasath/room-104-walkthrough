@@ -8,7 +8,7 @@ import { Walker } from './walk.js';
 import { PanoViewer } from './pano.js';
 
 const Q = new URLSearchParams(location.search);
-const ROOM = (Q.get('room') || '104').replace(/[^0-9A-Za-z_]/g, '');
+const ROOM = window.ROOM_NOW;                  // set in index.html from ?room=
 const BASE = `data/${ROOM}/`;
 const SHOT = Q.get('shot');
 const isTouch = matchMedia('(pointer:coarse)').matches || ('ontouchstart' in window && navigator.maxTouchPoints > 0);
@@ -47,11 +47,7 @@ const scene = new THREE.Scene();
 scene.background = new THREE.Color(0x000000);
 const camera = new THREE.PerspectiveCamera(72, innerWidth / innerHeight, 0.03, 80);
 const S = await fetch(BASE + 'scene.json').then(r => r.ok ? r.json() : fail(`No data for room ${ROOM} (${BASE}scene.json).`));
-const HOTEL = 'Mathura Residency', ROOM_NAME = 'Deluxe Room ' + S.room;
-$('title').textContent = HOTEL;
-$('title').appendChild(document.createElement('span')).textContent = ROOM_NAME;
-document.title = HOTEL + ' | ' + ROOM_NAME;
-document.querySelector('#load h2').textContent = ROOM_NAME;
+document.title = 'Mathura Residency | ' + window.ROOMS[ROOM][0];
 const texList = [...new Set(S.materials.filter(m => m.tex).map(m => LIGHT ? m.tex_s : m.tex))];
 const detList = [...new Set(S.materials.filter(m => m.detail).map(m => m.detail.file))];
 loadTotal = 4 + texList.length + detList.length + S.backdrops.length;
@@ -326,6 +322,14 @@ function setMode(m) {
   hint(m === 'walk' ? (isTouch ? 'Drag to look around. Use the round stick to walk.' : 'Drag to look around. W A S D or the arrow keys to walk.')
     : (isTouch ? 'Drag to look around, pinch to zoom. Tap a white ring to move.' : 'Drag to look around, wheel to zoom. Click a white ring to move.'));
   drawChips(); dirty = true;
+}
+// other rooms: a fresh page load, so the memory of this room is freed first (phones). Walk or 360 and the quality stay as chosen
+for (const [no, [name, short]] of Object.entries(window.ROOMS)) {
+  const b = document.createElement('button'); b.textContent = short; b.title = name;
+  if (no === ROOM) { b.className = 'on'; b.setAttribute('aria-current', 'true'); }
+  b.onclick = () => { if (no === ROOM) return; const p = new URLSearchParams(location.search); p.set('room', no); p.delete('view');
+    if (mode === 'pano') p.set('mode', 'pano'); else p.delete('mode'); location.search = p.toString(); };
+  $('rooms').appendChild(b);
 }
 $('mWalk').onclick = () => setMode('walk');
 $('mPano').onclick = () => setMode('pano');

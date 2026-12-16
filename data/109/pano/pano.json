@@ -1,0 +1,81 @@
+{
+ "room": "109",
+ "yaw_deg": 0.0,
+ "items": [
+  {
+   "name": "pano_1_entry",
+   "test": false,
+   "source": "pano_1_entry.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    4.28,
+    -0.1308,
+    1.89
+   ],
+   "start_towards": "window",
+   "mb": 0.41,
+   "mb_s": 0.12
+  },
+  {
+   "name": "pano_2_between_beds",
+   "test": false,
+   "source": "pano_2_between_beds.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    1.88,
+    -0.1308,
+    -0.34
+   ],
+   "start_towards": "window",
+   "mb": 0.54,
+   "mb_s": 0.17
+  },
+  {
+   "name": "pano_3_window_side",
+   "test": false,
+   "source": "pano_3_window_side.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    -1.2,
+    -0.9308,
+    1.95
+   ],
+   "start_towards": "bed",
+   "mb": 0.53,
+   "mb_s": 0.17
+  },
+  {
+   "name": "pano_4_walk_in",
+   "test": false,
+   "source": "pano_4_walk_in.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    4.13,
+    -0.1308,
+    -3.81
+   ],
+   "start_towards": "window",
+   "mb": 0.62,
+   "mb_s": 0.19
+  },
+  {
+   "name": "pano_5_tv_wall",
+   "test": false,
+   "source": "pano_5_tv_wall.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    3.63,
+    -0.1308,
+    -0.28
+   ],
+   "start_towards": "window",
+   "mb": 0.51,
+   "mb_s": 0.16
+  }
+ ]
+}

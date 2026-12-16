@@ -7,11 +7,11 @@
 <meta name="apple-mobile-web-app-capable" content="yes">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Crect width='16' height='16' rx='3' fill='%230f6f73'/%3E%3C/svg%3E">
 <meta name="robots" content="noindex">
-<title>Mathura Residency | Deluxe Room 104</title>
-<meta name="description" content="Actual design of our room, modelled in 3D.">
+<title>Mathura Residency | Our rooms in 3D</title>
+<meta name="description" content="Actual design of our rooms, modelled in 3D.">
 <meta property="og:site_name" content="Mathura Residency">
-<meta property="og:title" content="Mathura Residency | Deluxe Room 104">
-<meta property="og:description" content="Actual design of our room, modelled in 3D. Walk through it in your browser.">
+<meta property="og:title" content="Mathura Residency | Our rooms in 3D">
+<meta property="og:description" content="Actual design of our rooms, modelled in 3D. Walk through them in your browser.">
 <meta property="og:type" content="website">
 <style>
   :root { --ink:#24211d; --muted:#6c655c; --panel:rgba(255,253,249,.88); --line:rgba(60,50,40,.16); --accent:#0f6f73; }
@@ -27,10 +27,9 @@
   #top { top:calc(10px + env(safe-area-inset-top)); left:calc(10px + env(safe-area-inset-left)); right:10px; flex-wrap:wrap; pointer-events:none; }
   #top > * { pointer-events:auto; }
   #title { background:var(--panel); border-radius:999px; padding:6px 13px; font-weight:600; border:1px solid var(--line); }
-  #title span { font-weight:400; color:var(--muted); margin-left:7px; }
-  #seg { display:flex; background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:2px; }
-  #seg button { border:0; background:transparent; padding:5px 12px; }
-  #seg button.on { background:var(--accent); color:#fff; }
+  #seg, #rooms { display:flex; background:var(--panel); border:1px solid var(--line); border-radius:999px; padding:2px; }
+  #seg button, #rooms button { border:0; background:transparent; padding:5px 12px; }
+  #seg button.on, #rooms button.on { background:var(--accent); color:#fff; }
   #top .gap { flex:1; }
   #chips { bottom:calc(10px + env(safe-area-inset-bottom)); left:10px; right:10px; overflow-x:auto; scrollbar-width:none; padding:2px; }
   #chips::-webkit-scrollbar { display:none; }
@@ -72,7 +71,7 @@
   @media (max-width:640px) {
     button { padding:8px 12px; font-size:14px; }
     #title { padding:7px 11px; }
-    #seg button { padding:6px 10px; }
+    #seg button, #rooms button { padding:6px 10px; }
     #hint { font-size:12px; white-space:normal; text-align:center; width:max-content; max-width:calc(100vw - 40px); }
   }
   @media (max-height:460px) and (orientation:landscape) {
@@ -84,9 +83,20 @@
 <script type="importmap">{ "imports": { "three": "./lib/three.module.js" } }</script>
 </head>
 <body>
-<div id="load"><h1>Mathura Residency</h1><h2>Deluxe Room 104</h2><p>Actual design of our room, modelled in 3D</p><div id="loadmsg">Loading the room</div><div class="track"><div class="fill" id="loadfill"></div></div><div id="loadpct">0 %</div></div>
+<div id="load"><h1>Mathura Residency</h1><h2></h2><p>Actual design of our room, modelled in 3D</p><div id="loadmsg">Loading the room</div><div class="track"><div class="fill" id="loadfill"></div></div><div id="loadpct">0 %</div></div>
+<script>
+// the rooms of this page: folder in data/ = [name, short name on the button]. A new room needs its data folder and one line here.
+window.ROOMS = {
+  104: ['Deluxe Room 104', 'Deluxe 104'],
+  109: ['Family Room 109', 'Family 109'],
+};
+window.ROOM_NOW = (new URLSearchParams(location.search).get('room') || '104').replace(/[^0-9A-Za-z_]/g, '');
+if (!window.ROOMS[window.ROOM_NOW]) window.ROOM_NOW = '104';
+document.querySelector('#load h2').textContent = window.ROOMS[window.ROOM_NOW][0];
+</script>
 <div id="top" class="bar">
-  <div id="title">Mathura Residency<span>Deluxe Room 104</span></div>
+  <div id="title">Mathura Residency</div>
+  <div id="rooms" role="group" aria-label="Room"></div>
   <div id="seg"><button id="mWalk" class="on">Walk</button><button id="mPano">360 views</button></div>
   <div class="gap"></div>
   <button id="tilt" style="display:none">Tilt</button>
@@ -100,6 +110,6 @@
 <div id="hot"></div>
 <div id="fade"></div>
 <div id="stats"></div>
-<script type="module" src="./js/app.js?v=2"></script>
+<script type="module" src="./js/app.js?v=3"></script>
 </body>
 </html>
