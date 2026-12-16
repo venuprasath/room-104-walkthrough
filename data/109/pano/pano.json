@@ -29,7 +29,7 @@
     -0.34
    ],
    "start_towards": "window",
-   "mb": 0.54,
+   "mb": 0.55,
    "mb_s": 0.17
   },
   {
@@ -44,8 +44,8 @@
     1.95
    ],
    "start_towards": "bed",
-   "mb": 0.53,
-   "mb_s": 0.17
+   "mb": 0.54,
+   "mb_s": 0.18
   },
   {
    "name": "pano_4_walk_in",
@@ -74,7 +74,7 @@
     -0.28
    ],
    "start_towards": "window",
-   "mb": 0.51,
+   "mb": 0.52,
    "mb_s": 0.16
   }
  ]

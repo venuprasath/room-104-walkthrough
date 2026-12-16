@@ -1,7 +1,7 @@
 {
  "version": 1,
  "room": "109",
- "made": "2026-12-16 23:11",
+ "made": "2026-12-17 02:50",
  "quick": false,
  "source": "room109_bake_copy.blend",
  "axes": "three.js: x = north, y = up, z = east (Blender X, Z, -Y)",
@@ -10,67 +10,67 @@
   {
    "mat": 0,
    "count": 402,
-   "vcount": 193,
+   "vcount": 192,
    "itype": 2,
    "pos": [
     0,
-    2316
+    2304
    ],
    "nrm": [
-    2316,
-    772
+    2304,
+    768
    ],
    "uv0": [
-    3088,
-    772
+    3072,
+    768
    ],
    "uv1": [
-    3860,
-    772
+    3840,
+    768
    ],
    "idx": [
-    4632,
+    4608,
     804
    ],
    "col": null,
    "bs": [
-    8.4046,
-    8.3935,
-    -5.7221,
-    6.5095
+    8.4107,
+    8.3928,
+    -5.7128,
+    6.5002
    ]
   },
   {
    "mat": 1,
    "count": 2241,
-   "vcount": 694,
+   "vcount": 696,
    "itype": 2,
    "pos": [
-    5436,
-    8328
+    5412,
+    8352
    ],
    "nrm": [
     13764,
-    2776
+    2784
    ],
    "uv0": [
-    16540,
-    2776
+    16548,
+    2784
    ],
    "uv1": [
-    19316,
-    2776
+    19332,
+    2784
    ],
    "idx": [
-    22092,
+    22116,
     4482
    ],
    "col": null,
    "bs": [
-    9.378,
-    7.6381,
-    -4.5253,
-    6.0771
+    9.3719,
+    7.6413,
+    -4.5396,
+    6.0923
    ]
   },
   {
@@ -79,23 +79,23 @@
    "vcount": 309,
    "itype": 2,
    "pos": [
-    26576,
+    26600,
     3708
    ],
    "nrm": [
-    30284,
+    30308,
     1236
    ],
    "uv0": [
-    31520,
+    31544,
     1236
    ],
    "uv1": [
-    32756,
+    32780,
     1236
    ],
    "idx": [
-    33992,
+    34016,
     3300
    ],
    "col": null,
@@ -112,127 +112,127 @@
    "vcount": 16,
    "itype": 2,
    "pos": [
-    37292,
+    37316,
     192
    ],
    "nrm": [
-    37484,
+    37508,
     64
    ],
    "uv0": [
-    37548,
+    37572,
     64
    ],
    "uv1": [
-    37612,
+    37636,
     64
    ],
    "idx": [
-    37676,
+    37700,
     84
    ],
    "col": null,
    "bs": [
     8.2883,
     5.1308,
-    -3.0229,
-    4.7129
+    -3.0363,
+    4.6997
    ]
   },
   {
    "mat": 4,
-   "count": 1764,
-   "vcount": 1288,
+   "count": 1770,
+   "vcount": 1292,
    "itype": 2,
    "pos": [
-    37760,
-    15456
+    37784,
+    15504
    ],
    "nrm": [
-    53216,
-    5152
+    53288,
+    5168
    ],
    "uv0": [
-    58368,
-    5152
+    58456,
+    5168
    ],
    "uv1": [
-    63520,
-    5152
+    63624,
+    5168
    ],
    "idx": [
-    68672,
-    3528
+    68792,
+    3540
    ],
    "col": null,
    "bs": [
-    9.4013,
+    9.4022,
     5.181,
-    -3.2128,
-    5.51
+    -3.2121,
+    5.5101
    ]
   },
   {
    "mat": 5,
-   "count": 27936,
-   "vcount": 8964,
+   "count": 27852,
+   "vcount": 8952,
    "itype": 2,
    "pos": [
-    72200,
-    107568
+    72332,
+    107424
    ],
    "nrm": [
-    179768,
-    35856
+    179756,
+    35808
    ],
    "uv0": [
-    215624,
-    35856
+    215564,
+    35808
    ],
    "uv1": [
-    251480,
-    35856
+    251372,
+    35808
    ],
    "idx": [
-    287336,
-    55872
+    287180,
+    55704
    ],
    "col": null,
    "bs": [
-    9.7668,
-    5.7956,
-    -4.452,
-    4.7805
+    9.7642,
+    5.7936,
+    -4.4574,
+    4.7794
    ]
   },
   {
    "mat": 6,
-   "count": 54,
-   "vcount": 36,
+   "count": 42,
+   "vcount": 28,
    "itype": 2,
    "pos": [
-    343208,
-    432
+    342884,
+    336
    ],
    "nrm": [
-    343640,
-    144
+    343220,
+    112
    ],
    "uv0": null,
    "uv1": [
-    343784,
-    144
+    343332,
+    112
    ],
    "idx": [
-    343928,
-    108
+    343444,
+    84
    ],
    "col": null,
    "bs": [
     12.6877,
-    6.8785,
-    -5.2395,
-    2.8042
+    6.7986,
+    -4.688,
+    3.1284
    ]
   },
   {
@@ -241,20 +241,20 @@
    "vcount": 2496,
    "itype": 2,
    "pos": [
-    344036,
+    343528,
     29952
    ],
    "nrm": [
-    373988,
+    373480,
     9984
    ],
    "uv0": null,
    "uv1": [
-    383972,
+    383464,
     9984
    ],
    "idx": [
-    393956,
+    393448,
     16848
    ],
    "col": null,
@@ -268,31 +268,31 @@
   {
    "mat": 8,
    "count": 9168,
-   "vcount": 2410,
+   "vcount": 2409,
    "itype": 2,
    "pos": [
-    410804,
-    28920
+    410296,
+    28908
    ],
    "nrm": [
-    439724,
-    9640
+    439204,
+    9636
    ],
    "uv0": null,
    "uv1": [
-    449364,
-    9640
+    448840,
+    9636
    ],
    "idx": [
-    459004,
+    458476,
     18336
    ],
    "col": null,
    "bs": [
-    8.1958,
+    8.1951,
     6.1387,
-    -3.9947,
-    3.6563
+    -4.0107,
+    3.6405
    ]
   },
   {
@@ -301,24 +301,24 @@
    "vcount": 670,
    "itype": 2,
    "pos": [
-    477340,
+    476812,
     8040
    ],
    "nrm": [
-    485380,
+    484852,
     2680
    ],
    "uv0": null,
    "uv1": [
-    488060,
+    487532,
     2680
    ],
    "idx": [
-    490740,
+    490212,
     4080
    ],
    "col": [
-    494820,
+    494292,
     2680
    ],
    "bs": [
@@ -330,35 +330,35 @@
   },
   {
    "mat": 10,
-   "count": 2790,
-   "vcount": 864,
+   "count": 3426,
+   "vcount": 1056,
    "itype": 2,
    "pos": [
-    497500,
-    10368
+    496972,
+    12672
    ],
    "nrm": [
-    507868,
-    3456
+    509644,
+    4224
    ],
    "uv0": [
-    511324,
-    3456
+    513868,
+    4224
    ],
    "uv1": [
-    514780,
-    3456
+    518092,
+    4224
    ],
    "idx": [
-    518236,
-    5580
+    522316,
+    6852
    ],
    "col": null,
    "bs": [
-    10.4201,
-    5.2832,
-    -4.4224,
-    4.8807
+    10.4868,
+    5.5649,
+    -4.4935,
+    4.8746
    ]
   },
   {
@@ -367,20 +367,20 @@
    "vcount": 12,
    "itype": 2,
    "pos": [
-    523816,
+    529168,
     144
    ],
    "nrm": [
-    523960,
+    529312,
     48
    ],
    "uv0": null,
    "uv1": [
-    524008,
+    529360,
     48
    ],
    "idx": [
-    524056,
+    529408,
     36
    ],
    "col": null,
@@ -397,23 +397,23 @@
    "vcount": 280,
    "itype": 2,
    "pos": [
-    524092,
+    529444,
     3360
    ],
    "nrm": [
-    527452,
+    532804,
     1120
    ],
    "uv0": [
-    528572,
+    533924,
     1120
    ],
    "uv1": [
-    529692,
+    535044,
     1120
    ],
    "idx": [
-    530812,
+    536164,
     1008
    ],
    "col": null,
@@ -430,23 +430,23 @@
    "vcount": 96,
    "itype": 2,
    "pos": [
-    531820,
+    537172,
     1152
    ],
    "nrm": [
-    532972,
+    538324,
     384
    ],
    "uv0": [
-    533356,
+    538708,
     384
    ],
    "uv1": [
-    533740,
+    539092,
     384
    ],
    "idx": [
-    534124,
+    539476,
     648
    ],
    "col": null,
@@ -460,34 +460,34 @@
   {
    "mat": 14,
    "count": 13350,
-   "vcount": 3376,
+   "vcount": 3379,
    "itype": 2,
    "pos": [
-    534772,
-    40512
+    540124,
+    40548
    ],
    "nrm": [
-    575284,
-    13504
+    580672,
+    13516
    ],
    "uv0": null,
    "uv1": [
-    588788,
-    13504
+    594188,
+    13516
    ],
    "idx": [
-    602292,
+    607704,
     26700
    ],
    "col": [
-    628992,
-    13504
+    634404,
+    13516
    ],
    "bs": [
     7.7115,
     6.0608,
-    -3.544,
-    0.9706
+    -3.5442,
+    0.9707
    ]
   },
   {
@@ -496,20 +496,20 @@
    "vcount": 20,
    "itype": 2,
    "pos": [
-    642496,
+    647920,
     240
    ],
    "nrm": [
-    642736,
+    648160,
     80
    ],
    "uv0": null,
    "uv1": [
-    642816,
+    648240,
     80
    ],
    "idx": [
-    642896,
+    648320,
     60
    ],
    "col": null,
@@ -526,20 +526,20 @@
    "vcount": 1400,
    "itype": 2,
    "pos": [
-    642956,
+    648380,
     16800
    ],
    "nrm": [
-    659756,
+    665180,
     5600
    ],
    "uv0": null,
    "uv1": [
-    665356,
+    670780,
     5600
    ],
    "idx": [
-    670956,
+    676380,
     9696
    ],
    "col": null,
@@ -556,24 +556,24 @@
    "vcount": 144,
    "itype": 2,
    "pos": [
-    680652,
+    686076,
     1728
    ],
    "nrm": [
-    682380,
+    687804,
     576
    ],
    "uv0": null,
    "uv1": [
-    682956,
+    688380,
     576
    ],
    "idx": [
-    683532,
+    688956,
     432
    ],
    "col": [
-    683964,
+    689388,
     576
    ],
    "bs": [
@@ -589,24 +589,24 @@
    "vcount": 192,
    "itype": 2,
    "pos": [
-    684540,
+    689964,
     2304
    ],
    "nrm": [
-    686844,
+    692268,
     768
    ],
    "uv0": null,
    "uv1": [
-    687612,
+    693036,
     768
    ],
    "idx": [
-    688380,
+    693804,
     1272
    ],
    "col": [
-    689652,
+    695076,
     768
    ],
    "bs": [
@@ -622,23 +622,23 @@
    "vcount": 5164,
    "itype": 2,
    "pos": [
-    690420,
+    695844,
     61968
    ],
    "nrm": [
-    752388,
+    757812,
     20656
    ],
    "uv0": [
-    773044,
+    778468,
     20656
    ],
    "uv1": [
-    793700,
+    799124,
     20656
    ],
    "idx": [
-    814356,
+    819780,
     33900
    ],
    "col": null,
@@ -651,27 +651,60 @@
   },
   {
    "mat": 20,
+   "count": 2364,
+   "vcount": 1330,
+   "itype": 2,
+   "pos": [
+    853680,
+    15960
+   ],
+   "nrm": [
+    869640,
+    5320
+   ],
+   "uv0": null,
+   "uv1": [
+    874960,
+    5320
+   ],
+   "idx": [
+    880280,
+    4728
+   ],
+   "col": [
+    885008,
+    5320
+   ],
+   "bs": [
+    10.8644,
+    6.7996,
+    -4.809,
+    2.9987
+   ]
+  },
+  {
+   "mat": 21,
    "count": 582,
    "vcount": 196,
    "itype": 2,
    "pos": [
-    848256,
+    890328,
     2352
    ],
    "nrm": [
-    850608,
+    892680,
     784
    ],
    "uv0": [
-    851392,
+    893464,
     784
    ],
    "uv1": [
-    852176,
+    894248,
     784
    ],
    "idx": [
-    852960,
+    895032,
     1164
    ],
    "col": null,
@@ -683,29 +716,29 @@
    ]
   },
   {
-   "mat": 21,
+   "mat": 22,
    "count": 114,
    "vcount": 41,
    "itype": 2,
    "pos": [
-    854124,
+    896196,
     492
    ],
    "nrm": [
-    854616,
+    896688,
     164
    ],
    "uv0": null,
    "uv1": [
-    854780,
+    896852,
     164
    ],
    "idx": [
-    854944,
+    897016,
     228
    ],
    "col": [
-    855172,
+    897244,
     164
    ],
    "bs": [
@@ -716,28 +749,28 @@
    ]
   },
   {
-   "mat": 22,
+   "mat": 23,
    "count": 19488,
    "vcount": 4586,
    "itype": 2,
    "pos": [
-    855336,
+    897408,
     55032
    ],
    "nrm": [
-    910368,
+    952440,
     18344
    ],
    "uv0": [
-    928712,
+    970784,
     18344
    ],
    "uv1": [
-    947056,
+    989128,
     18344
    ],
    "idx": [
-    965400,
+    1007472,
     38976
    ],
    "col": null,
@@ -749,28 +782,28 @@
    ]
   },
   {
-   "mat": 23,
+   "mat": 24,
    "count": 17118,
    "vcount": 3176,
    "itype": 2,
    "pos": [
-    1004376,
+    1046448,
     38112
    ],
    "nrm": [
-    1042488,
+    1084560,
     12704
    ],
    "uv0": [
-    1055192,
+    1097264,
     12704
    ],
    "uv1": [
-    1067896,
+    1109968,
     12704
    ],
    "idx": [
-    1080600,
+    1122672,
     34236
    ],
    "col": null,
@@ -782,61 +815,61 @@
    ]
   },
   {
-   "mat": 24,
+   "mat": 25,
    "count": 338772,
-   "vcount": 60676,
+   "vcount": 60677,
    "itype": 2,
    "pos": [
-    1114836,
-    728112
+    1156908,
+    728124
    ],
    "nrm": [
-    1842948,
-    242704
+    1885032,
+    242708
    ],
    "uv0": [
-    2085652,
-    242704
+    2127740,
+    242708
    ],
    "uv1": [
-    2328356,
-    242704
+    2370448,
+    242708
    ],
    "idx": [
-    2571060,
+    2613156,
     677544
    ],
    "col": null,
    "bs": [
-    10.7872,
+    10.7874,
     5.6034,
-    -4.8117,
-    3.0171
+    -4.8111,
+    3.0177
    ]
   },
   {
-   "mat": 25,
+   "mat": 26,
    "count": 136896,
    "vcount": 26932,
    "itype": 2,
    "pos": [
-    3248604,
+    3290700,
     323184
    ],
    "nrm": [
-    3571788,
+    3613884,
     107728
    ],
    "uv0": [
-    3679516,
+    3721612,
     107728
    ],
    "uv1": [
-    3787244,
+    3829340,
     107728
    ],
    "idx": [
-    3894972,
+    3937068,
     273792
    ],
    "col": null,
@@ -848,28 +881,28 @@
    ]
   },
   {
-   "mat": 26,
+   "mat": 27,
    "count": 119760,
    "vcount": 21376,
    "itype": 2,
    "pos": [
-    4168764,
+    4210860,
     256512
    ],
    "nrm": [
-    4425276,
+    4467372,
     85504
    ],
    "uv0": [
-    4510780,
+    4552876,
     85504
    ],
    "uv1": [
-    4596284,
+    4638380,
     85504
    ],
    "idx": [
-    4681788,
+    4723884,
     239520
    ],
    "col": null,
@@ -881,28 +914,28 @@
    ]
   },
   {
-   "mat": 27,
+   "mat": 28,
    "count": 9984,
    "vcount": 3056,
    "itype": 2,
    "pos": [
-    4921308,
+    4963404,
     36672
    ],
    "nrm": [
-    4957980,
+    5000076,
     12224
    ],
    "uv0": [
-    4970204,
+    5012300,
     12224
    ],
    "uv1": [
-    4982428,
+    5024524,
     12224
    ],
    "idx": [
-    4994652,
+    5036748,
     19968
    ],
    "col": null,
@@ -914,28 +947,28 @@
    ]
   },
   {
-   "mat": 28,
+   "mat": 29,
    "count": 68448,
    "vcount": 13446,
    "itype": 2,
    "pos": [
-    5014620,
+    5056716,
     161352
    ],
    "nrm": [
-    5175972,
+    5218068,
     53784
    ],
    "uv0": [
-    5229756,
+    5271852,
     53784
    ],
    "uv1": [
-    5283540,
+    5325636,
     53784
    ],
    "idx": [
-    5337324,
+    5379420,
     136896
    ],
    "col": null,
@@ -947,25 +980,25 @@
    ]
   },
   {
-   "mat": 29,
+   "mat": 30,
    "count": 174150,
    "vcount": 36164,
    "itype": 2,
    "pos": [
-    5474220,
+    5516316,
     433968
    ],
    "nrm": [
-    5908188,
+    5950284,
     144656
    ],
    "uv0": null,
    "uv1": [
-    6052844,
+    6094940,
     144656
    ],
    "idx": [
-    6197500,
+    6239596,
     348300
    ],
    "col": null,
@@ -977,28 +1010,28 @@
    ]
   },
   {
-   "mat": 30,
+   "mat": 31,
    "count": 10092,
    "vcount": 2350,
    "itype": 2,
    "pos": [
-    6545800,
+    6587896,
     28200
    ],
    "nrm": [
-    6574000,
+    6616096,
     9400
    ],
    "uv0": [
-    6583400,
+    6625496,
     9400
    ],
    "uv1": [
-    6592800,
+    6634896,
     9400
    ],
    "idx": [
-    6602200,
+    6644296,
     20184
    ],
    "col": null,
@@ -1010,25 +1043,25 @@
    ]
   },
   {
-   "mat": 31,
+   "mat": 32,
    "count": 318,
    "vcount": 176,
    "itype": 2,
    "pos": [
-    6622384,
+    6664480,
     2112
    ],
    "nrm": [
-    6624496,
+    6666592,
     704
    ],
    "uv0": null,
    "uv1": [
-    6625200,
+    6667296,
     704
    ],
    "idx": [
-    6625904,
+    6668000,
     636
    ],
    "col": null,
@@ -1040,25 +1073,25 @@
    ]
   },
   {
-   "mat": 32,
+   "mat": 33,
    "count": 1536,
    "vcount": 544,
    "itype": 2,
    "pos": [
-    6626540,
+    6668636,
     6528
    ],
    "nrm": [
-    6633068,
+    6675164,
     2176
    ],
    "uv0": null,
    "uv1": [
-    6635244,
+    6677340,
     2176
    ],
    "idx": [
-    6637420,
+    6679516,
     3072
    ],
    "col": null,
@@ -1070,28 +1103,28 @@
    ]
   },
   {
-   "mat": 33,
+   "mat": 34,
    "count": 1800,
    "vcount": 432,
    "itype": 2,
    "pos": [
-    6640492,
+    6682588,
     5184
    ],
    "nrm": [
-    6645676,
+    6687772,
     1728
    ],
    "uv0": [
-    6647404,
+    6689500,
     1728
    ],
    "uv1": [
-    6649132,
+    6691228,
     1728
    ],
    "idx": [
-    6650860,
+    6692956,
     3600
    ],
    "col": null,
@@ -1103,29 +1136,29 @@
    ]
   },
   {
-   "mat": 34,
+   "mat": 35,
    "count": 1500,
    "vcount": 1000,
    "itype": 2,
    "pos": [
-    6654460,
+    6696556,
     12000
    ],
    "nrm": [
-    6666460,
+    6708556,
     4000
    ],
    "uv0": null,
    "uv1": [
-    6670460,
+    6712556,
     4000
    ],
    "idx": [
-    6674460,
+    6716556,
     3000
    ],
    "col": [
-    6677460,
+    6719556,
     4000
    ],
    "bs": [
@@ -1136,29 +1169,29 @@
    ]
   },
   {
-   "mat": 35,
+   "mat": 36,
    "count": 1548,
    "vcount": 1032,
    "itype": 2,
    "pos": [
-    6681460,
+    6723556,
     12384
    ],
    "nrm": [
-    6693844,
+    6735940,
     4128
    ],
    "uv0": null,
    "uv1": [
-    6697972,
+    6740068,
     4128
    ],
    "idx": [
-    6702100,
+    6744196,
     3096
    ],
    "col": [
-    6705196,
+    6747292,
     4128
    ],
    "bs": [
@@ -1169,29 +1202,29 @@
    ]
   },
   {
-   "mat": 36,
+   "mat": 37,
    "count": 17154,
    "vcount": 5088,
    "itype": 2,
    "pos": [
-    6709324,
+    6751420,
     61056
    ],
    "nrm": [
-    6770380,
+    6812476,
     20352
    ],
    "uv0": null,
    "uv1": [
-    6790732,
+    6832828,
     20352
    ],
    "idx": [
-    6811084,
+    6853180,
     34308
    ],
    "col": [
-    6845392,
+    6887488,
     20352
    ],
    "bs": [
@@ -1202,25 +1235,25 @@
    ]
   },
   {
-   "mat": 37,
+   "mat": 38,
    "count": 36,
    "vcount": 24,
    "itype": 2,
    "pos": [
-    6865744,
+    6907840,
     288
    ],
    "nrm": [
-    6866032,
+    6908128,
     96
    ],
    "uv0": null,
    "uv1": [
-    6866128,
+    6908224,
     96
    ],
    "idx": [
-    6866224,
+    6908320,
     72
    ],
    "col": null,
@@ -1269,8 +1302,8 @@
    "name": "M_paint_wall_cream",
    "role": "diffuse",
    "color": [
-    0.81587,
-    0.63943,
+    0.8159,
+    0.63945,
     0.53564
    ],
    "tex": "tex/M_paint_wall_cream.jpg",
@@ -1324,9 +1357,9 @@
    "name": "M_floor_threshold_stone",
    "role": "floor",
    "color": [
-    0.84496,
-    0.59995,
-    0.42357
+    0.84588,
+    0.60062,
+    0.42404
    ],
    "tex": "tex/M_floor_threshold_stone.jpg",
    "tex_s": "tex/M_floor_threshold_stone_s.jpg",
@@ -1347,9 +1380,9 @@
    "name": "M_skirting_tile",
    "role": "diffuse",
    "color": [
-    0.90286,
-    0.64962,
-    0.45181
+    0.90284,
+    0.64966,
+    0.45182
    ],
    "tex": "tex/M_skirting_tile.jpg",
    "tex_s": "tex/M_skirting_tile_s.jpg",
@@ -1370,8 +1403,8 @@
    "name": "M_wood_teak",
    "role": "diffuse",
    "color": [
-    0.52397,
-    0.18539,
+    0.52473,
+    0.18632,
     0.00289
    ],
    "tex": "tex/M_wood_teak.jpg",
@@ -1488,9 +1521,9 @@
    "name": "M_wood_teak_frame",
    "role": "diffuse",
    "color": [
-    0.24758,
-    0.07531,
-    0.00481
+    0.24431,
+    0.0764,
+    0.00489
    ],
    "tex": "tex/M_wood_teak_frame.jpg",
    "tex_s": "tex/M_wood_teak_frame_s.jpg",
@@ -1722,6 +1755,32 @@
    "lmfull": false,
    "detail": null,
    "bump": 0.0004
+  },
+  {
+   "name": "plain colours 0.8_0.5_1.5_0_0.5_0_0.03",
+   "role": "diffuse",
+   "color": [
+    1,
+    1,
+    1
+   ],
+   "tex": null,
+   "rough": 0.8,
+   "metal": 0.0,
+   "f0": 0.04,
+   "emit": [
+    0,
+    0,
+    0
+   ],
+   "opacity": 1.0,
+   "vcolor": true,
+   "spec": false,
+   "coat": [
+    0.03016,
+    0.25749,
+    7.0
+   ]
   },
   {
    "name": "M_book_cover_teal",
@@ -2317,8 +2376,8 @@
      128,
      44
     ],
-    "lum": "fXx8fHx8fHx8fHx8fHx8fHx8e3t7e3t7e3t7e3t7enp6enp6enp4d3Z5eHdxc3Vub2NkZGVkZmZfYGdhYFpaWlhYWFtdXGJYY2Jia2locG9gbG1xcXJ0cXN0dnRpeHZ3eHR2dnZocnd3d3t7e3t7e3t7e3x8fHx8fHx8fHx8fH19fX19fXx8fHx8fHx8fHx8fHx8fHt7e3t7e3t7e3t7e3p6enp6enp6eXh3d3dycnRvcGRoZGtkYWdeaWRgW1tZWVhYWWVbYFpfXGRraWtvbG1ncHJxc3N0dXZ2anh3dnh1dnd3cHV4dnp7e3t7e3t7fHx8fHx8fHx8fHx9fX19fX19fX19fX19fHx8fHx8fHx8fHx8fHx8e3t7e3t7e3t7e3t6enp6enp6enl5eHRzc3NvcGVvaWNkamNjZmFhY2NcWFpgY2BqXWBlam5pam9rb3BycHR0dXd1dm55eHd3eHh1cXR3eHN7e3t7e3t7fHx8fHx8fHx8fH19fX19fX19fX19fX19fX19fX19fHx8fHx8fHx8fHx8fHx7e3t7e3t7e3t7e3p6enp6enp6eXV2d3JucWtvZGRoal1gYGBjbWdeWGNqalxfaGRsaW1tbnBocnNyc3R2d3hvd3h3eHh3dnF4eXp1e3t7e3t8fHx8fHx8fHx8fX19fX19fX19fX19fX19fX19fX19fX19fX18fHx8fHx8fHx8fHx8fHt7e3t7e3t7e3t6enp6enp6eXZ5eHVycW5wbWRmZFxqZGRua1phYWlraWlsamhlbm5tbW1ydHV0c3N3cXl4d3l4eHZ1eHt5d3t7e3x8fHx8fHx8fHx9fX19fX19fX19fX19fn59fX19fX19fX19fX19fX19fX18fHx8fHx8fHx8fHx8e3t7e3t7e3t7enp6enp6eXh4dnJzcm5ubWJoaGJsaW5pW1xhaWlnbmxuanBxb3RtdXJ1c3Z3dXJ4eXd5eHlwdnh7e3d7e3x8fHx8fHx8fX19fX19fX19fX19fX5+fn5+fn5+fn59fX19fX19fX19fX19fX19fX18fHx8fHx8fHx8fHx7e3t7e3t7e3t6enp6enp4eXV0cGxwb2dtXmlrbGpoZWRra21vb21rcXJtcHB1dHN1eHd1eHl3eHl1eHt7e3t7fHx8fHx8fHx9fX19fX19fX19fX1+fn5+fn5+fn5+fn5+fn5+fn5+fX19fX19fX19fX19fX19fXx8fHx8fHx8fHx8fHt7e3t7e3t7enp6enp6eXZ0dHBvbWxnbWtsbG5aZG1ub3BubG9zcHNtc3d0c3Z1cXd4eXd3dHp7e3t8fHx8fHx8fH19fX19fX19fX1+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fn19fX19fX19fX19fX19fXx8fHx8fHx8fHx8e3t7e3t7e3t6enp6eHZ3dXF0cXBvbm1ub25ubHBwbmxwc3NycHF0cnR1dHZ4d3d5eHl7e3x8fHx8fHx9fX19fX19fX19fn5+fn5+fn5+fn5+fn5+fn9/fn5+fn5+fn5+fn5+fn5+fn5+fn59fX19fX19fX19fX19fXx8fHx8fHx8fHx7e3t7e3t7e3p5eHh3cnJzcXFvbm9ycG9xb29wbnR1eHRuc3d0dXR0dnd5eXd7fHx8fHx8fH19fX19fX19fX5+fn5+fn5+fn5+fn5+f39/f39/f39/f39+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fX19fX19fX19fX19fXx8fHx8fHx8fHt7e3t7e3p6enh0dXdydHJwbnJwbnJvcnJvdXh4c3d1dnV0dnh5ent7fHx8fHx9fX19fX19fX5+fn5+fn5+fn5+fn5/f39/f39/f39/f38AfwAAAAAAAAB/f35+fn5+fn5+fn5+fn5+fn5+fn5+fn19fX19fX19fX19fXx8fHx8fHx8fHt7e3t7eHR3eHd1d3Jvc3Rtc3BxcXB1eHlzdnR2dnZ6e3t8fHx8fX19fX19fX1+fn5+fn5+fn5+fn9/f39/f39/f39/f38AAAAAAAAAAAAAAAAAAAAAAAAAAH9/f35+fn5+fn5+fn5+fn5+fn5+fn5+fX19fX19fX19fX18fHx8fHx8fHx7dHd1dHV4dnVzdW5zc3Fxc3V2c3V1dnd3eXx7e319fX19fX1+fn5+fn5+fn5+f39/f39/f39/f39/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/f39+fn5+fn5+fn5+fn5+fn5+fn19fX19fX19fX19fHx8fHx7enp1dHh3dHJ2bnR0dHFydXVyc3d2d3t6enl2fX5+fn5+fn5+fn9/f39/f39/f39/f39/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAACSlot/k46WkpEAAAAAAHsAAH17AHkAAHh7AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcwAAdAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACXinKUkgAAAAAAAAAAAAAAAHkAAAAAdH8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1eAAAeQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABuAAAAAHd3dHQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB4dQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHUAAAAAcgB5eXIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB5dgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHYAdnIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdnoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB8eHYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-    "cnt": "/v////////////////////////////////////////////////////Pe9tv2/////////v////7//////////////////////+vV9O3//+L///////////////////////////XX7/////////////////////////////////7////////////////////////////////////////////////////////o38vn////////////////////////////////////6d30/v/k/v///f7////////////////////v1v7//////////////////////////////////////////////////////////////////////////////////////////////+fc//////7////////////////////////////r7fn/9O/4///+///////////////////5zOj///////////////////////////////////////////////////////////////////////////////////////////////z///bd/f////7+/////////////////////////93V+f711v///fv/////////////////8eH+////////////////////////////////////////////////////////////////////////////////////////////////8fbr/v/b8v///f7///7////////////////////2yfro+/3L+fn////6+f///////////tTl///////////////////////////////////////////////////////////////////////////////////////////////////////z2uPo4P3/+v3/////1////////P////////Lj/sf79s34///1zfH///////////Dk+///////////////////////////////////////////////////////////////////////////////////////////////////////7Ovw59/sx9na2vX+//3S+f////r7/8r/////9f//u+LZyPf78ev/9u7u///////V1f////////////////////////////////////////////////////////////////////////////////////////////////////////////Hp8OTg6t3+6vXr7M/T7Pv+9fj/wf////v2///Y+/b67/76////8enq///3x/b////////////////////////////////////////////////////////////////////////////////////////////////////////////////53v3///P6+t/838rm6v76/fnl9+3x/P//7M/h/vL8+PH35eHy////49/+////////////////////////////////////////////////s+D4/v///////////////////////////////////////////////////////////+X///////j4xert1en+/vz7/ePu///////n7cD+///3+P/6//n3/tfw///////////////////////////////////////////////3zKgBBStMYpaw5fj///////////////////////////////////////////////////////////////zb+f7U8f/9//r5+fv////39+v60P////v3//n//+rL/v////////////////////////////////////////3Ys49UOQgABAAAAAAAAAACDD1dja7X9v/////////////////////////////////////////////////8+v//+L7y++ry//7++/7////++P77/vbd///9/fr////V4f//////////////////////////////////+ee7iFkzDAEAAAAAAAAAAAAAAAAAAAAAAAAAAAERI0dun8zp+v//////////////////////////////////////6+7n6/bfvPr94/3//v/+//////7//vn/9/v8////////vPH////////////////////////////937qQYTsSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYRWiZxtz3///////////////////////////////////8/e7u+P/6/P7///z//////////f////3/+/z8//TF//bz//////////////////bfs35iOxICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARHiIYEwoaCwQAAAAAAAMAAAURAAgAABY1AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGQAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAREzEpDAAAAAAAAAAAAAAAABYAAAAAGAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIBwAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAAAAABMGHBUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABcAAAAAEQAJEh8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA0ACA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFBAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+    "lum": "fXx8fHx8fHx8fHx8fHx8fHx8e3t7e3t7e3t7e3t7enp6enp6enp4d3Z5eHdxc3Vub2NkZGVkZmZfYGdhYFpaWlhYWFtdXGJYY2Jia2locG9gbG1xcXJ0cXN0dnRpeHZ3eHR2dnZocnd3d3t7e3t7e3t7e3x8fHx8fHx8fHx8fH19fX19fXx8fHx8fHx8fHx8fHx8fHt7e3t7e3t7e3t7e3p6enp6enp6eXh3d3dycnRvcGRoZGtkYWdeaWRgW1tZWVhYWWVbYFpfXGRraWtvbG1ncHJxc3N0dXZ2anh3dnh1dnd3cHV4dnp7e3t7e3t7fHx8fHx8fHx8fHx9fX19fX19fX19fX19fHx8fHx8fHx8fHx8fHx8e3t7e3t7e3t7e3t6enp6enp6enl5eHRzc3NvcGVvaWNkamNjZmFhY2NcWFpgY2BqXWBlam5pam9rb3BycHR0dXd1dm55eHd3eHh1cHR3eHN7e3t7e3t7fHx8fHx8fHx8fH19fX19fX19fX19fX19fX19fX19fHx8fHx8fHx8fHx8fHx7e3t7e3t7e3t7e3p6enp6enp6eXV2d3JucWtvZGRoal1gYGBjbWdeWGNqalxfaGRsaW1tbnBocnNyc3R2d3hvd3h3eHh3dnF4eXp1e3t7e3t8fHx8fHx8fHx8fX19fX19fX19fX19fX19fX19fX19fX19fX18fHx8fHx8fHx8fHx8fHt7e3t7e3t7e3t6enp6enp6eXZ5eHVycW5wbWRmZFxqZGRua1phYWlraWlsamhlbm5tbW1ydHV0c3N3cXl4d3l4eHZ1eHt5d3t7e3x8fHx8fHx8fHx9fX19fX19fX19fX19fn59fX19fX19fX19fX19fX19fX18fHx8fHx8fHx8fHx8e3t7e3t7e3t7enp6enp6eXh4dnJzcm5ubWJoaGJsaW5pW1xhaWlnbmxuanBxb3RtdXJ1c3Z3dXJ4eXd5eHlwdnh7e3d7e3x8fHx8fHx8fX19fX19fX19fX19fX5+fn5+fn5+fn59fX19fX19fX19fX19fX19fX18fHx8fHx8fHx8fHx7e3t7e3t7e3t6enp6enp4eXV0cGxwb2dtXmlrbGpoZWRra21vb21rcXJtcHB1dHN1eHd1eHl3eHl1eHt7e3t7fHx8fHx8fHx9fX19fX19fX19fX1+fn5+fn5+fn5+fn5+fn5+fn5+fX19fX19fX19fX19fX19fXx8fHx8fHx8fHx8fHt7e3t7e3t7enp6enp6eXZ0dHBvbWxnbWtsbG5aZG1ub3BubG9zcHNtc3d0c3Z1cXd4eXd3dHp7e3t8fHx8fHx8fH19fX19fX19fX1+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fn19fX19fX19fX19fX19fXx8fHx8fHx8fHx8e3t7e3t7e3t6enp6eHZ3dXF0cXBvbm1ub25ubHBwbmxwc3NycHF0cnR1dHZ4d3d5eHl7e3x8fHx8fHx9fX19fX19fX19fn5+fn5+fn5+fn5+fn5+fn9/fn5+fn5+fn5+fn5+fn5+fn5+fn59fX19fX19fX19fX19fXx8fHx8fHx8fHx7e3t7e3t7e3p5eHh3cnJzcXFvbm9ycG9xb29wbnR1eHRuc3d0dXR0dnd5eXd7fHx8fHx8fH19fX19fX19fX5+fn5+fn5+fn5+fn5+f39/f39/f39/f39+fn5+fn5+fn5+fn5+fn5+fn5+fn5+fX19fX19fX19fX19fXx8fHx8fHx8fHt7e3t7e3p6enh0dXdydHJwbnJwbnJvcnJvdXh4c3d1dnV0dnh5ent7fHx8fHx9fX19fX19fX5+fn5+fn5+fn5+fn5/f39/f39/f39/f38AfwAAAAAAAAB/f35+fn5+fn5+fn5+fn5+fn5+fn5+fn19fX19fX19fX19fXx8fHx8fHx8fHt7e3t7eHR3eHd1d3Jvc3Rtc3BxcXB1eHlzdnR2dnZ6e3t8fHx8fX19fX19fX1+fn5+fn5+fn5+fn9/f39/f39/f39/f38AAAAAAAAAAAAAAAAAAAAAAAAAAH9/f35+fn5+fn5+fn5+fn5+fn5+fn5+fX19fX19fX19fX18fHx8fHx8fHx7dHd1dHV4dnVzdW5zc3Fxc3V2c3V1dnd3eXx7e319fX19fX1+fn5+fn5+fn5+f39/f39/f39/f39/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB/f39+fn5+fn5+fn5+fn5+fn5+fn19fX19fX19fX19fHx8fHx7enp1dHh3dHJ2bnR0dHFydXVyc3d2d3t6enl2fX5+fn5+fn5+fn9/f39/f39/f39/f39/AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAACSlot/k46WkpEAAAAAAHsAAH17AHkAAHh7AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAcwAAdAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACXinKUkgAAAAAAAAAAAAAAAHkAAAAAdH8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB1eAAAeQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABuAAAAAHd3dHQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB4dQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHUAAAAAcgB5eXIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB5dgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHYAdnIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAdnoAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAB8eHYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+    "cnt": "/v////////////////////////////////////////////////////Pe9tv2/////////v////7//////////////////////+vV9O3//+L///////////////////////////XX7/////////////////////////////////7////////////////////////////////////////////////////////o38vn////////////////////////////////////6d30/v/k/v///f7////////////////////v1v7//////////////////////////////////////////////////////////////////////////////////////////////+fc//////7////////////////////////////r7fn/9O/4///+///////////////////5zuj///////////////////////////////////////////////////////////////////////////////////////////////z///bd/f////7+/////////////////////////93V+f711v///fv/////////////////8eH+////////////////////////////////////////////////////////////////////////////////////////////////8fbr/v/b8v///f7///7////////////////////2yfro+/3L+fn////6+f///////////tTl///////////////////////////////////////////////////////////////////////////////////////////////////////z2uPo4P3/+v3/////1////////P////////Lj/sf79s34///1zfH///////////Dl+///////////////////////////////////////////////////////////////////////////////////////////////////////7Ovw59/sx9na2vX+//3S+f////r7/8r/////9f//u+LYyPf78ev/9u7u///////V1f////////////////////////////////////////////////////////////////////////////////////////////////////////////Hp8OTg6t3+6vXr7M/T7Pv+9fj/wf////v2///Y+/b67/76////8enq///3x/b////////////////////////////////////////////////////////////////////////////////////////////////////////////////53v3///P6+t/838rm6v76/fnl9+3x/P//7M/h/vL8+PH35eHy////49/+////////////////////////////////////////////////s+D4/v///////////////////////////////////////////////////////////+X///////j4xert1en+/vz7/ePu///////n7cD////3+P/6//n3/tfw///////////////////////////////////////////////3zKgBBStMYpaw5fj///////////////////////////////////////////////////////////////zb+f7U8f/9//r5+fv////39+v60P////v3//n//+vL/v////////////////////////////////////////3Ys49UOQgABAAAAAAAAAACDD1dja7X9v/////////////////////////////////////////////////8+v//+L7y++ry//7++/7////++P77/vbd///9/fr////V4f//////////////////////////////////+ee7iFkzDAEAAAAAAAAAAAAAAAAAAAAAAAAAAAERI0dun8zp+v//////////////////////////////////////6+7n6/bfvPr94/3//v/+//////7//vn/9/v8////////vPH////////////////////////////937qQYTsSAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYRWiZxtz3///////////////////////////////////8/e7u+P/6/P7///z//////////f////3/+/z8//TF//bz//////////////////bftH5iOxICAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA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AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAARHiIYEwoaCwQAAAAAAAMAAAURAAgAABY1AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAGQAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAREzEpDAAAAAAAAAAAAAAAABYAAAAAGAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAIBwAABAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAOAAAAABMGHBUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAHEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABcAAAAAEQAJEh8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA0ACA4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACgYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAFBAIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
     "enc": [
      10,
      12
@@ -2373,7 +2432,7 @@
       ],
       "fov": 83.9999981251459,
       "aspect": 1.5,
-      "m": 1.18724
+      "m": 1.18739
      },
      {
       "name": "109_2_both_beds_and_windows",
@@ -2389,7 +2448,7 @@
       ],
       "fov": 87.9999991727668,
       "aspect": 1.5,
-      "m": 1.36501
+      "m": 1.36534
      },
      {
       "name": "109_4_bed_right",
@@ -2405,7 +2464,7 @@
       ],
       "fov": 65.99999819428143,
       "aspect": 1.5,
-      "m": 1.36152
+      "m": 1.36173
      },
      {
       "name": "109_5_bed_left",
@@ -2421,7 +2480,7 @@
       ],
       "fov": 65.99999819428143,
       "aspect": 1.5,
-      "m": 1.0719
+      "m": 1.07114
      },
      {
       "name": "109_9_whole_room_from_above",
@@ -2437,7 +2496,7 @@
       ],
       "fov": 83.9999981251459,
       "aspect": 1.5,
-      "m": 1.01791
+      "m": 1.01735
      }
     ],
     "corners": [
@@ -2806,9 +2865,9 @@
   ],
   [
    9.8146,
-   -1.5143,
+   -1.5679,
    9.8507,
-   -1.4006
+   -1.4542
   ],
   [
    11.8923,
@@ -3164,26 +3223,26 @@
   }
  ],
  "stats": {
-  "triangles": 337561,
-  "vertices": 208919,
-  "groups": 38,
-  "geo_mb": 6.87,
-  "objects": 192,
-  "seconds": 2170,
+  "triangles": 338531,
+  "vertices": 210429,
+  "groups": 39,
+  "geo_mb": 6.91,
+  "objects": 206,
+  "seconds": 2005,
   "heavy_seconds": {
-   "colour textures": 19.6,
-   "detail tiles": 7.3,
-   "light map 1/4": 238.8,
-   "light map 2/4": 242.1,
-   "light map 3/4": 255.7,
-   "light map 4/4": 250.7,
-   "light map, shades": 751.7,
-   "light map, buried pixels": 58.2,
-   "denoise": 90.7,
-   "render env.exr": 122.5,
-   "render bd.exr": 14.2,
+   "colour textures": 23.0,
+   "detail tiles": 7.6,
+   "light map 1/4": 235.5,
+   "light map 2/4": 235.7,
+   "light map 3/4": 237.9,
+   "light map 4/4": 235.7,
+   "light map, shades": 643.9,
+   "light map, buried pixels": 50.8,
+   "denoise": 86.8,
+   "render env.exr": 116.1,
+   "render bd.exr": 14.0,
    "render bd_cal.exr": 1.2,
-   "coat layer furnace (14 settings)": 3.3
+   "coat layer furnace (15 settings)": 3.5
   }
  }
 }
