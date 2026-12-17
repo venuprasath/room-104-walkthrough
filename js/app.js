@@ -2,8 +2,8 @@
 // switches to the 360 pictures. URL options: ?room=104  ?q=light|full  ?view=<name or number>  ?shot=<name or number>
 // (still picture for screenshots, no interface)  ?stats=1 (frame rate, draw calls)
 import * as THREE from 'three';
-import { U, makeMaterial, setEnvDefines, setLut, setPost, setCoat, rgbmToLinear } from './materials.js';
-import { Planar } from './reflect.js';
+import { U, makeMaterial, setEnvDefines, setLut, setPost, setCoat, rgbmToLinear } from './materials.js?v=6';
+import { Planar } from './reflect.js?v=6';
 import { Walker } from './walk.js';
 import { PanoViewer } from './pano.js';
 
@@ -240,10 +240,45 @@ S.backdrops.forEach((b, i) => {
 });
 
 // planar reflections
+// the floor plan from above (floor-role triangles at floor height) as a mask texture for the floor reflection pass
+function floorMask(list, fy) {
+  const tris = [], lo = [1e9, 1e9], hi = [-1e9, -1e9];
+  for (const m of list) {
+    const P = m.geometry.attributes.position.array, I = m.geometry.index.array;
+    for (let i = 0; i < I.length; i += 3) {
+      const a = I[i] * 3, b = I[i + 1] * 3, c = I[i + 2] * 3;
+      if (Math.abs(P[a + 1] - fy) > 0.003 || Math.abs(P[b + 1] - fy) > 0.003 || Math.abs(P[c + 1] - fy) > 0.003) continue;
+      const t = [P[a], P[a + 2], P[b], P[b + 2], P[c], P[c + 2]];
+      if ((t[2] - t[0]) * (t[5] - t[1]) - (t[3] - t[1]) * (t[4] - t[0]) < 0) t.push(...t.splice(2, 2));   // all one way round
+      tris.push(t);
+      for (const k of [0, 2, 4]) { lo[0] = Math.min(lo[0], tris.at(-1)[k]); hi[0] = Math.max(hi[0], tris.at(-1)[k]);
+        lo[1] = Math.min(lo[1], tris.at(-1)[k + 1]); hi[1] = Math.max(hi[1], tris.at(-1)[k + 1]); }
+    }
+  }
+  if (!tris.length) return false;
+  lo[0] -= 0.05; lo[1] -= 0.05; hi[0] += 0.05; hi[1] += 0.05;
+  const px = Math.max((hi[0] - lo[0]) / 2048, (hi[1] - lo[1]) / 2048, 0.0025);      // 2.5 mm a pixel, at most 2048
+  const W = Math.ceil((hi[0] - lo[0]) / px), H = Math.ceil((hi[1] - lo[1]) / px);
+  const cv = document.createElement('canvas'); cv.width = W; cv.height = H;
+  const g = cv.getContext('2d'); g.fillStyle = '#fff'; g.beginPath();
+  for (const t of tris) {
+    g.moveTo((t[0] - lo[0]) / px, (t[1] - lo[1]) / px); g.lineTo((t[2] - lo[0]) / px, (t[3] - lo[1]) / px);
+    g.lineTo((t[4] - lo[0]) / px, (t[5] - lo[1]) / px); g.closePath();
+  }
+  g.fill('nonzero');
+  const tex = new THREE.CanvasTexture(cv);
+  tex.flipY = false; tex.generateMipmaps = false; tex.minFilter = tex.magFilter = THREE.LinearFilter;
+  tex.wrapS = tex.wrapT = THREE.ClampToEdgeWrapping;
+  U.uMask.value = tex; U.uMaskY.value = fy;
+  U.uMaskBox.value.set(lo[0], lo[1], 1 / (W * px), 1 / (H * px));
+  return true;
+}
 let floorRefl = null, mirrorRefl = null;
 const reflOn = !LIGHT;
 if (S.floor && floorMeshes.length && reflOn) {
-  floorRefl = new Planar({ point: new THREE.Vector3(0, S.floor.y, 0), normal: new THREE.Vector3(0, 1, 0), scale: 0.5, blur: 2, hdr: HDR_RT, clip: U.uClip, clipOffset: 0.004 });
+  floorRefl = new Planar({ point: new THREE.Vector3(0, S.floor.y, 0), normal: new THREE.Vector3(0, 1, 0), scale: 0.5, blur: 2, hdr: HDR_RT, clip: U.uClip,
+    clipOffset: 0.0006, mask: floorMask(floorMeshes, S.floor.y) ? U.uMaskOn : null });   // 17.12.2026: clipOffset was 0.004
+                                                 // (the lowest 4 mm of skirtings and door bottoms were missing in the reflection)
   U.uFloorTex.value = floorRefl.texture; U.uFloorOn.value = 1;
 }
 if (S.mirror && mirrorMeshes.length) {

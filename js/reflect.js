@@ -5,14 +5,15 @@ import * as THREE from 'three';
 const BLUR_V = 'varying vec2 v; void main(){ v = uv; gl_Position = vec4(position.xy, 0.0, 1.0); }';
 const BLUR_F = `uniform sampler2D t; uniform vec2 d; varying vec2 v;
 void main(){
-  vec3 c = texture2D(t, v).rgb * 0.2270270270;
-  c += (texture2D(t, v + d * 1.3846153846).rgb + texture2D(t, v - d * 1.3846153846).rgb) * 0.3162162162;
-  c += (texture2D(t, v + d * 3.2307692308).rgb + texture2D(t, v - d * 3.2307692308).rgb) * 0.0702702703;
-  gl_FragColor = vec4(c, 1.0);
+  vec4 c = texture2D(t, v) * 0.2270270270;           // alpha carried along: pixels left out of the floor reflection
+  c += (texture2D(t, v + d * 1.3846153846) + texture2D(t, v - d * 1.3846153846)) * 0.3162162162;   // (alpha 0, black)
+  c += (texture2D(t, v + d * 3.2307692308) + texture2D(t, v - d * 3.2307692308)) * 0.0702702703;   // do not spread
+  gl_FragColor = c;
 }`;
 
 export class Planar {
-  constructor({ point, normal, scale = 0.5, blur = 0, hdr = true, clip = null, clipOffset = 0.01 }) {
+  constructor({ point, normal, scale = 0.5, blur = 0, hdr = true, clip = null, clipOffset = 0.01, mask = null }) {
+    this.mask = mask;                              // uniform {value}: 1 while this pass runs (materials.js uMaskOn)
     this.clip = clip;                              // uniform {value: Vector4}: the materials discard what is behind the plane
     this.clipOffset = clipOffset;                  // ... and what is closer than this in front of it (a mirror's backing
                                                    // board, slightly tilted against the glass, showed as a black wedge)
@@ -72,9 +73,16 @@ export class Planar {
     const vis = hide.map(o => o.visible);
     hide.forEach(o => { o.visible = false; });
     const old = renderer.getRenderTarget();
+    let bg = null, cc = null, ca = 1;
+    if (this.mask) {                               // empty pixels: alpha 0 too
+      bg = scene.background; scene.background = null;
+      cc = renderer.getClearColor(new THREE.Color()); ca = renderer.getClearAlpha(); renderer.setClearColor(0x000000, 0);
+      this.mask.value = 1;
+    }
     renderer.setRenderTarget(this.rt);
     renderer.clear();
     renderer.render(scene, cam);
+    if (this.mask) { this.mask.value = 0; scene.background = bg; renderer.setClearColor(cc, ca); }
     if (this.blur > 0) {
       const W = this.rt.width, H = this.rt.height;
       for (let i = 0; i < this.blur; i++) {

@@ -15,6 +15,11 @@ export const U = {                                    // shared by every materia
   uMirrorTex: { value: null }, uMirrorMat: { value: new THREE.Matrix4() }, uMirrorOn: { value: 0 },
   uReflHDR: { value: 1 },
   uClip: { value: new THREE.Vector4(0, 0, 0, 1) },     // reflection passes: drop what lies behind the mirror / floor plane
+  // floor reflection pass (17.12.2026): what the mirrored camera sees through a point of the floor plane where there is
+  // no floor (inside a wall, under a skirting: the garden card behind the culled wall) never shows itself, but the blur
+  // carried it into the floor beside the skirting as a bright line. Such pixels are written with alpha 0 and the blur
+  // and the floor lookup leave them out. uMask: floor plan seen from above (1 = floor), uMaskBox: x0, z0, 1/w, 1/d
+  uMask: { value: null }, uMaskOn: { value: 0 }, uMaskBox: { value: new THREE.Vector4(0, 0, 1, 1) }, uMaskY: { value: 0 },
   // the worker's post.py (look.json "post"): white balance gains, exposure, shoulder, sRGB, S-curve
   uPostWb: { value: new THREE.Vector3(1, 1, 1) }, uPostExp: { value: 1 }, uPostSh: { value: 0.72 }, uPostCon: { value: 0.12 },
   uPostOvr: { value: 3 }, uPostOvw: { value: 0.6 },
@@ -98,6 +103,9 @@ uniform vec3 uBdRefl, uCoat, uGWb;
 uniform float uGGain, uGKnee, uGMax;
 uniform float uLmRange, uLmEnc, uRough, uMetal, uF0, uOpacity, uScale, uReflPass, uEnvOn, uFloorOn, uFloorGain, uMirrorOn, uReflHDR;
 uniform vec4 uClip;
+uniform sampler2D uMask;
+uniform float uMaskOn, uMaskY;
+uniform vec4 uMaskBox;
 uniform vec3 uEmit;
 uniform sampler2D uEnvMap;
 uniform vec3 uBoxMin, uBoxMax, uProbe;
@@ -134,6 +142,13 @@ vec3 outColor(vec3 c) { return uToneMap > 0.5 ? toDisplay(c) + dither() : c; }
 
 void main() {
   if (dot(vec4(vW, 1.0), uClip) < 0.0) discard;
+  if (uMaskOn > 0.5) {                                // floor reflection pass: seen through floor plane without floor?
+    vec3 dv = vW - cameraPosition;
+    vec2 q = (cameraPosition.xz + dv.xz * ((uMaskY - cameraPosition.y) / max(dv.y, 1e-6)) - uMaskBox.xy) * uMaskBox.zw;
+    if (dv.y <= 0.0 || any(lessThan(q, vec2(0.0))) || any(greaterThan(q, vec2(1.0))) || texture2D(uMask, q).r < 0.5) {
+      gl_FragColor = vec4(0.0); return;
+    }
+  }
   vec3 N = normalize(vN);
   if (!gl_FrontFacing) N = -N;
   vec3 V = normalize(cameraPosition - vW);
@@ -231,8 +246,9 @@ void main() {
       #ifdef FLOOR
         if (uFloorOn > 0.5 && uReflPass < 0.5) {
           vec4 p = uFloorMat * vec4(vW, 1.0);
-          vec3 r = texture2D(uFloorTex, p.xy / p.w).rgb;
-          vec3 Ff = clamp(Fs * uFloorGain, 0.0, 1.0);
+          vec4 rr = texture2D(uFloorTex, p.xy / p.w);      // alpha: share of real reflection in the blurred texel
+          vec3 r = rr.rgb / max(rr.a, 1e-3);
+          vec3 Ff = clamp(Fs * uFloorGain, 0.0, 1.0) * step(0.004, rr.a);
           if (uReflHDR < 0.5) { gl_FragColor = vec4(mix(toDisplay(col * (1.0 - Ff)), r, Ff), 1.0); return; }
           col = col * (1.0 - Ff) + r * Ff;
         } else if (uEnvOn > 0.5) {
