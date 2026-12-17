@@ -312,7 +312,7 @@ export function makeMaterial(m, { map = null, backdropScale = 1, detail = null }
       uBdRefl: { value: new THREE.Vector3(...(m.refl || [1, 1, 1])) },
       uCoat: { value: new THREE.Vector3(...(m.coat || [0, 0, 1])) },
       uGGain: { value: 1 }, uGKnee: { value: 0 }, uGMax: { value: 0.9 }, uGWb: { value: new THREE.Vector3(1, 1, 1) },
-      uRough: { value: role === 'screen' ? Math.min(m.rough ?? 0.05, 0.05) : (m.rough ?? 0.6) },
+      uRough: { value: role === 'screen' ? Math.min(m.rough ?? 0.05, m.rough_max ?? 0.05) : (m.rough ?? 0.6) },
       uMetal: { value: role === 'mirror' ? 1 : (m.metal ?? 0) },
       uF0: { value: m.f0 ?? 0.04 },
       uEmit: { value: new THREE.Vector3(...(m.emit || [0, 0, 0])) },

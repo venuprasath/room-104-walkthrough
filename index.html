@@ -88,6 +88,7 @@
 // the rooms of this page: folder in data/ = [name, short name on the button]. A new room needs its data folder and one line here.
 window.ROOMS = {
   104: ['Deluxe Room 104', 'Deluxe 104'],
+  108: ['Suite Room 108', 'Suite 108'],
   109: ['Family Room 109', 'Family 109'],
 };
 window.ROOM_NOW = (new URLSearchParams(location.search).get('room') || '104').replace(/[^0-9A-Za-z_]/g, '');
@@ -110,6 +111,6 @@ document.querySelector('#load h2').textContent = window.ROOMS[window.ROOM_NOW][0
 <div id="hot"></div>
 <div id="fade"></div>
 <div id="stats"></div>
-<script type="module" src="./js/app.js?v=6"></script>
+<script type="module" src="./js/app.js?v=7"></script>
 </body>
 </html>

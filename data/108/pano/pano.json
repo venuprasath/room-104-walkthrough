@@ -1,0 +1,81 @@
+{
+ "room": "108",
+ "yaw_deg": 0.0,
+ "items": [
+  {
+   "name": "pano_1_entry",
+   "test": false,
+   "source": "pano_1_entry.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    2.0,
+    0.1292,
+    -2.2
+   ],
+   "start_towards": "window",
+   "mb": 0.59,
+   "mb_s": 0.17
+  },
+  {
+   "name": "pano_2_hall_centre",
+   "test": false,
+   "source": "pano_2_hall_centre.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    -0.18,
+    0.1292,
+    -1.6
+   ],
+   "start_towards": "window",
+   "mb": 0.7,
+   "mb_s": 0.2
+  },
+  {
+   "name": "pano_3_tv_partition",
+   "test": false,
+   "source": "pano_3_tv_partition.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    -1.28,
+    0.1292,
+    -2.35
+   ],
+   "start_towards": "window",
+   "mb": 0.72,
+   "mb_s": 0.21
+  },
+  {
+   "name": "pano_4_bedroom",
+   "test": false,
+   "source": "pano_4_bedroom.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    -0.98,
+    0.1292,
+    -3.85
+   ],
+   "start_towards": "window",
+   "mb": 0.56,
+   "mb_s": 0.16
+  },
+  {
+   "name": "pano_5_wardrobe_mirror",
+   "test": false,
+   "source": "pano_5_wardrobe_mirror.png",
+   "face": 1280,
+   "face_s": 640,
+   "start": [
+    1.27,
+    0.1292,
+    -1.4
+   ],
+   "start_towards": "window",
+   "mb": 0.65,
+   "mb_s": 0.19
+  }
+ ]
+}

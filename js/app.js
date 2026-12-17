@@ -2,8 +2,8 @@
 // switches to the 360 pictures. URL options: ?room=104  ?q=light|full  ?view=<name or number>  ?shot=<name or number>
 // (still picture for screenshots, no interface)  ?stats=1 (frame rate, draw calls)
 import * as THREE from 'three';
-import { U, makeMaterial, setEnvDefines, setLut, setPost, setCoat, rgbmToLinear } from './materials.js?v=6';
-import { Planar } from './reflect.js?v=6';
+import { U, makeMaterial, setEnvDefines, setLut, setPost, setCoat, rgbmToLinear } from './materials.js?v=7';
+import { Planar } from './reflect.js?v=7';
 import { Walker } from './walk.js';
 import { PanoViewer } from './pano.js';
 
@@ -202,7 +202,8 @@ function gardenLevel(G, mat) {
     const cc = new THREE.PerspectiveCamera(v.fov, v.aspect, 0.05, 100);
     cc.position.set(...v.pos); cc.lookAt(cc.position.clone().add(new THREE.Vector3(...v.dir))); cc.updateMatrixWorld(); cc.updateProjectionMatrix();
     const mc = measure(cc);
-    if (mc) cal.push({ p: new THREE.Vector3(...v.pos), d: new THREE.Vector3(...v.dir).normalize(), lc: Math.log(v.m / mc), name: v.name });
+    if (mc) cal.push({ p: new THREE.Vector3(...v.pos), d: new THREE.Vector3(...v.dir).normalize(), lc: Math.log(v.m / mc), name: v.name,
+                       lb: Math.log(v.b || 1) });   // b = measured web/Blender garden correction at this camera (room 108); 1 in the other rooms
   }
   const lc0 = cal.length ? cal.reduce((s, c) => s + c.lc, 0) / cal.length : 0;
   const fwd = new THREE.Vector3();
@@ -213,12 +214,19 @@ function gardenLevel(G, mat) {
       sw += w; sl += w * c.lc; }
     return Math.exp(sw > 1e-3 ? sl / sw : lc0);
   }
+  function bias(cam) {                             // room 108: the card's own median, as measured here, is off for some cameras
+    if (!cal.length) return 1;
+    cam.getWorldDirection(fwd); let sw = 0, sl = 0;
+    for (const c of cal) { const w = Math.exp(-cam.position.distanceToSquared(c.p) / 2) * Math.exp(-(1 - fwd.dot(c.d)) / 0.15) + 1e-4;
+      sw += w; sl += w * c.lb; }
+    return Math.exp(sw > 1e-3 ? sl / sw : 0);
+  }
   const TW = 0.94;                                 // the app's glass in front of the card lets through about this much
   return {
     update(cam, dt, now) {                         // true while the level is still moving
       const m = measure(cam);
       if (m !== null) { const c = corr(cam), mB = m * c;
-        target = Math.min(Math.max(G.level / mB, G.gmin), G.gmax) * c; }   // post.py's gain on what its picture shows
+        target = Math.min(Math.max(G.level / mB, G.gmin), G.gmax) * c * bias(cam); }   // post.py's gain on what its picture shows
       if (k === null || now) k = target; else k *= Math.pow(target / k, 1 - Math.exp(-dt / 0.3));
       mat.uniforms.uGGain.value = Math.pow(k / G.kref, G.contrast) / TW;
       return Math.abs(Math.log(target / k)) > 0.004;
